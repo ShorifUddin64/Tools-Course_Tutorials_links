@@ -58,3 +58,7 @@
 * **DATA BASE**  https://youtu.be/i3cLr_3qNWM?si=H2DPe7N11qasjJlW
 * **DATA BASE** 
 * **Auto Cad** https://www.mediafire.com/?fhc2r2tc9c3s0f2
+---
+# IEC CORSE
+* **সিমুলেশন করতে**  NI Multisim
+* **সারকিট মেনুয়াল ল্যাব:** https://www.tinkercad.com/dashboard/tutorials
