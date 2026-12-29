@@ -66,4 +66,4 @@
 
 # 🎢Data Strucher Lab
 
-* **Lab Link-**https://byte-sized-algorithms.vercel.app/#/big-o/1
+* **Lab Link-** https://byte-sized-algorithms.vercel.app/#/big-o/1
