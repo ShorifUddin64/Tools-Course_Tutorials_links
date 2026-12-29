@@ -62,3 +62,8 @@
 # IEC CORSE
 * **সিমুলেশন করতে**  NI Multisim
 * **সারকিট মেনুয়াল ল্যাব:** https://www.tinkercad.com/dashboard/tutorials
+  ---
+
+# 🎢Data Strucher Lab
+
+* **Lab Link-**https://byte-sized-algorithms.vercel.app/#/big-o/1
